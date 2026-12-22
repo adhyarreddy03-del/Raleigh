@@ -84,42 +84,42 @@
         <div class="grid-3">
           <article class="card place-card" data-category="museums">
             <span class="tag">Free Museum</span>
-            <h3>NC Museum of Natural Sciences</h3>
+            <h3><a href="https://www.naturalsciences.org/">NC Museum of Natural Sciences</a></h3>
             <p>See real dinosaur skeletons, live animals, and the giant globe theater.</p>
             <p class="meta">11 W Jones St &bull; Free Admission</p>
           </article>
 
           <article class="card place-card" data-category="parks">
             <span class="tag">Park &amp; Art</span>
-            <h3>NC Museum of Art Park</h3>
+            <h3> <a href="https://ncartmuseum.org/"> NC Museum of Art Park</a></h3>
             <p>Enjoy indoor galleries plus 164 acres of outdoor sculptures and trails.</p>
             <p class="meta">2110 Blue Ridge Rd &bull; Free Access</p>
           </article>
 
           <article class="card place-card" data-category="museums">
             <span class="tag">Family Favorite</span>
-            <h3>Marbles Kids Museum</h3>
+            <h3> <a href="https://marbleskidsmuseum.org/"> Marbles Kids Museum</a> </h3>
             <p>Hands-on kid-sized city, water play exhibits, and an IMAX theater.</p>
             <p class="meta">201 E Hargett St &bull; Tickets $9</p>
           </article>
 
           <article class="card place-card" data-category="parks">
             <span class="tag">Historic Park</span>
-            <h3>Pullen Park</h3>
+            <h3> <a href="https://raleighnc.gov/parks-and-recreation/places/pullen-park"> Pullen Park </a> </h3>
             <p>Ride a historic carousel, miniature train, and pedal boats on the lake.</p>
             <p class="meta">520 Ashe Ave &bull; Free Park Entry</p>
           </article>
 
           <article class="card place-card" data-category="sports">
             <span class="tag">NHL Hockey</span>
-            <h3>Lenovo Center (Hurricanes)</h3>
+            <h3> <a href="https://www.nhl.com/hurricanes/"> Lenovo Center (Hurricanes) </a> </h3>
             <p>Watch exciting NHL Carolina Hurricanes hockey and big concert tours.</p>
             <p class="meta">1400 Edwards Mill Rd &bull; Tickets Vary</p>
           </article>
 
           <article class="card place-card" data-category="sports">
             <span class="tag">Monthly Art</span>
-            <h3>First Friday Art Walk</h3>
+            <h3> <a href="https://downtownraleigh.org/first-friday-raleigh/events"> First Friday Art Walk </a> </h3>
             <p>Downtown galleries open late on the first Friday of every month.</p>
             <p class="meta">Downtown Raleigh &bull; Free Event</p>
           </article>
@@ -186,7 +186,16 @@
             <option value="family">Family with Kids</option>
             <option value="arts">Art &amp; Park Lover</option>
             <option value="foodie">Food &amp; Downtown Explorer</option>
+            <option value="accessible">People with Disabilities</option>
           </select>
+
+          <label for="trip-length">How long are you staying?</label>
+          <select id="trip-length">
+            <option value="1day">1 Day</option>
+            <option value="weekend">2&ndash;3 Days (Weekend)</option>
+            <option value="extended">4+ Days</option>
+          </select>
+
           <button class="btn-primary" onclick="makeTripPlan()">Show My Plan</button>
         </div>
 

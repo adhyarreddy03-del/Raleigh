@@ -110,6 +110,16 @@ nav a:hover {
   text-decoration: none;
 }
 
+/* 2. Hero Welcome Section */
+/*.hero {
+  background-color: var(--navy);
+ background-image: url("https://images.unsplash.com/photo-1684170382677-1c7d04a5effa");
+  background-size: cover;
+  background-position: center;
+ background-repeat: no-repeat;
+  color: var(--white);
+  padding: 100px 0;
+}*/
 
 /* Whole-page background */
 body {
@@ -137,6 +147,11 @@ body {
 
 .section:not(.alt-bg) .section-intro {
   color: #e5e7eb;
+}
+
+.section:not(.alt-bg) .planner-controls label {
+  color: var(--white);
+  font-weight: bold;
 }
 
 .eyebrow {
